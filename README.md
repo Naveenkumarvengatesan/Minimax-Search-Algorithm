@@ -1,6 +1,6 @@
 <h1>ExpNo 6 : Implement Minimax Search Algorithm for a Simple TIC-TAC-TOE game</h1> 
-<h3>Name: Mohamed Sameem</h3>
-<h3>Register Number: 212225040242 </h3>
+<h3>Name: Naveen Kumar V</h3>
+<h3>Register Number: 212225040277 </h3>
 <H3>Aim:</H3>
 <p>
     Implement Minimax Search Algorithm for a Simple TIC-TAC-TOE game
@@ -105,11 +105,12 @@ end
 <hr>
 <h2>Sample Input and Output</h2>
 
-![Sample 1](sample_1.png)
-![Sample 2](sample_2.png)
-![Sample 3](sample_3.png)
-![Sample 4](sample_4.png)
-![Sample 5](sample_5.png)
+<img width="520" height="334" alt="image" src="https://github.com/user-attachments/assets/f7c9147c-4df6-4d38-a34a-c9456d29d4d3" />
+<img width="520" height="446" alt="image" src="https://github.com/user-attachments/assets/110d9adc-2792-4513-867d-d66b58497045" />
+<img width="520" height="446" alt="image" src="https://github.com/user-attachments/assets/19c93a93-288b-48a3-aaee-d561b39d6624" />
+<img width="520" height="446" alt="image" src="https://github.com/user-attachments/assets/0307b112-0ad7-4e2a-988c-ab421f169dad" />
+<img width="520" height="586" alt="image" src="https://github.com/user-attachments/assets/2389f448-a374-4e4f-9fc2-aaf0845d873c" />
+
 
 <h2>Program:</h2>
 
@@ -275,12 +276,11 @@ if __name__ == "__main__":
     main()
 ```
 <h2>Output:</h2>
-<img width="520" height="1258" alt="Output 1" src="output_1.png" /><BR><BR>
+<img width="520" height="1258" alt="image" src="https://github.com/user-attachments/assets/3411d7c4-1834-4f12-bad3-d1e6f2a2971a" />
 
-<img width="520" height="782" alt="Output 2" src="output_2.png" /><BR><BR>
+<img width="520" height="782" alt="image" src="https://github.com/user-attachments/assets/795b4864-cece-48c9-84de-53eab9ce6a45" />
 
-<img width="520" height="810" alt="Output 3" src="output_3.png" />
+<img width="520" height="810" alt="image" src="https://github.com/user-attachments/assets/ea9920f4-c0f4-4223-b772-9122ee4a5f08" />
 
-<hr>
 <h2>Result:</h2>
 <p>Thus,Implementation of  Minimax Search Algorithm for a Simple TIC-TAC-TOE game wasa done successfully.</p>
